@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bewerbung zum Ober | Goki</title>
+<style>
+  :root {
+    --bg: #0b0a0c;
+    --panel: #141215;
+    --line: #2b2328;
+    --text: #e9e4e6;
+    --muted: #a0959a;
+    --accent: #b3122b;
+    --accent-soft: rgba(179, 18, 43, 0.12);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background:
+      radial-gradient(ellipse at top, rgba(179,18,43,0.16), transparent 60%),
+      var(--bg);
+    background-attachment: fixed;
+    color: var(--text);
+    font-family: "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+    line-height: 1.7;
+    padding: 56px 20px 80px;
+  }
+  .wrap { max-width: 840px; margin: 0 auto; }
+  header {
+    text-align: center;
+    padding: 30px 0 44px;
+    margin-bottom: 36px;
+    border-bottom: 1px solid var(--line);
+    position: relative;
+  }
+  header::after {
+    content: "";
+    position: absolute;
+    left: 50%; bottom: -1px;
+    width: 120px; height: 2px;
+    transform: translateX(-50%);
+    background: var(--accent);
+  }
+  .kicker {
+    color: var(--accent);
+    font-size: 13px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    font-weight: 600;
+  }
+  h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(34px, 6vw, 54px);
+    font-weight: 400;
+    letter-spacing: 1px;
+    margin: 12px 0 8px;
+  }
+  .sub { color: var(--muted); font-size: 16px; }
+  .sub b { color: var(--text); font-weight: 600; }
+  section {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    padding: 30px 32px;
+    margin-bottom: 22px;
+  }
+  h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: 400;
+    font-size: 24px;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: baseline;
+    gap: 14px;
+  }
+  h2 .num {
+    color: var(--accent);
+    font-size: 20px;
+    min-width: 26px;
+  }
+  h3 {
+    font-size: 13px;
+    color: var(--accent);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin: 26px 0 8px;
+    font-weight: 700;
+  }
+  p + p { margin-top: 12px; }
+  .facts {
+    display: grid;
+    grid-template-columns: 230px 1fr;
+    border-top: 1px solid var(--line);
+  }
+  .facts div {
+    padding: 10px 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .facts .k { color: var(--muted); font-size: 14px; padding-right: 16px; }
+  ul { list-style: none; }
+  ul li {
+    padding: 6px 0 6px 20px;
+    position: relative;
+  }
+  ul li::before {
+    content: "";
+    position: absolute;
+    left: 2px; top: 16px;
+    width: 6px; height: 6px;
+    background: var(--accent);
+    transform: rotate(45deg);
+  }
+  .duo {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-top: 6px;
+  }
+  .duo > div {
+    background: var(--accent-soft);
+    border-radius: 6px;
+    padding: 16px 18px;
+  }
+  .duo > div:last-child { background: rgba(160,149,154,0.08); }
+  .duo h3 { margin-top: 0; }
+  .case {
+    border-left: 2px solid var(--accent);
+    padding: 4px 0 4px 18px;
+    margin-bottom: 22px;
+  }
+  .case:last-child { margin-bottom: 0; }
+  .case h4 { font-size: 16px; margin-bottom: 6px; }
+  .case h4 span { color: var(--muted); font-weight: 400; }
+  .rating { display: grid; gap: 12px; }
+  .row {
+    display: grid;
+    grid-template-columns: 190px 1fr 48px;
+    align-items: center;
+    gap: 14px;
+  }
+  .row .label { color: var(--muted); font-size: 14px; }
+  .bar { height: 6px; background: var(--line); border-radius: 3px; overflow: hidden; }
+  .bar i { display: block; height: 100%; background: var(--accent); }
+  .row .val { text-align: right; font-weight: 600; }
+  .closing { text-align: center; }
+  .closing h2 { justify-content: center; }
+  .sign { color: var(--muted); margin-top: 18px; }
+  .sign b { color: var(--text); }
+  @media (max-width: 640px) {
+    section { padding: 22px 20px; }
+    .facts { grid-template-columns: 1fr; }
+    .facts .k { border-bottom: none; padding-bottom: 0; }
+    .duo { grid-template-columns: 1fr; }
+    .row { grid-template-columns: 1fr 40px; }
+    .row .bar { grid-column: 1 / -1; grid-row: 2; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="kicker">Japanische Kaiserliche Dämonenarmee</div>
+    <h1>Bewerbung zum Ober</h1>
+    <div class="sub"><b>Goki</b> · Soldat · Träger des Dämons Sōen</div>
+  </header>
+
+  <section>
+    <h2><span class="num">Ⅰ</span>OOC Informationen</h2>
+    <div class="facts">
+      <div class="k">Name / Nickname</div><div>Julian</div>
+      <div class="k">Alter</div><div>18</div>
+      <div class="k">Discord Name</div><div>juli_buli1206</div>
+      <div class="k">SteamID64</div><div>76561198262469997</div>
+      <div class="k">Garry's Mod Spielstunden</div><div>ca. 4000 Stunden</div>
+      <div class="k">Bisherige RP Erfahrung</div><div>Ich spiele seit zwei Jahren Garry's Mod RP, vor allem auf Star Wars und Naruto RP Servern. Dabei habe ich viele verschiedene Rollen gespielt, von einfachen Soldaten bis zu hohen Führungsposten.</div>
+      <div class="k">Erfahrung in Führungspositionen</div><div>Auf dem Naruto RP Server Yugen war ich Jonin des Hyuga Clans und hatte die ANBU Leitung inne. Auf NK war ich Ratsmitglied der Krieger, General, Darth der Hexer und Sergeant im Chaos Trupp.</div>
+      <div class="k">Ungefähre Aktivität</div><div>täglich bis zu 5 Stunden</div>
+      <div class="k">Kenntnisse über Owari no Seraph</div><div>mittelmäßig. Die Grundlagen der Welt, die Fraktionen und den Konflikt zwischen Menschen und Vampiren kenne ich, im Detail lerne ich aber gerne noch dazu.</div>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="num">Ⅱ</span>IC Informationen</h2>
+    <div class="facts">
+      <div class="k">Vor und Nachname</div><div>Goki</div>
+      <div class="k">Alter</div><div>19</div>
+      <div class="k">Geschlecht</div><div>männlich</div>
+      <div class="k">Herkunft</div><div>Nagoya, Japan</div>
+      <div class="k">Fraktion</div><div>Japanische Kaiserliche Dämonenarmee</div>
+      <div class="k">Familienzugehörigkeit</div><div>keine, bürgerliche Herkunft</div>
+      <div class="k">Aktueller Rang</div><div>Soldat</div>
+      <div class="k">Angestrebter Rang</div><div>Ober</div>
+    </div>
+
+    <h3>RP Story</h3>
+    <p>Goki war elf Jahre alt, als die Katastrophe die Welt veränderte. Innerhalb eines einzigen Tages starben alle Erwachsenen, auch seine Eltern. Zusammen mit seiner jüngeren Schwester Aiko und einigen anderen Kindern versteckte er sich monatelang in den Ruinen von Nagoya. Sie lebten von Vorräten aus verlassenen Geschäften und mussten ständig vor Vampiren und den Reitern der Apokalypse fliehen.</p>
+    <p>Eines Nachts entdeckte eine Vampirpatrouille ihr Versteck. Goki konnte entkommen, doch Aiko wurde verschleppt. Tagelang irrte er allein durch die Tunnel unter der Stadt, ohne Essen und ohne Licht. Als ihn ein Aufklärungstrupp der Dämonenarmee schließlich fand, saß er lachend in der Dunkelheit und redete mit niemandem. Die Soldaten hielten ihn für verloren, brachten ihn aber trotzdem nach Shibuya.</p>
+    <p>Dort meldete er sich freiwillig für die Ausbildung. Seine Ausbilder hielten ihn für unberechenbar, doch keiner trainierte so verbissen wie er. Mit 17 bestand er die Prüfung für eine verfluchte Waffe und schloss einen Pakt mit dem Dämon Sōen, der in seinem Katana gebunden ist. Anders als die meisten wehrt sich Goki nicht gegen die Stimme des Dämons, sondern unterhält sich mit ihm, streitet mit ihm und lacht über ihn. Genau das macht ihn so gefährlich und gleichzeitig so schwer einzuschätzen.</p>
+    <p>An der Front ist Goki berüchtigt. Er stürzt sich grinsend in Kämpfe, bei denen andere zurückweichen, und kommt trotzdem fast immer mit seinem ganzen Trupp zurück. Hinter dem Wahnsinn steckt ein scharfer Verstand und ein einziges Ziel: seine Schwester zu finden und jeden Vampir zu vernichten, der ihm dabei im Weg steht. Um das zu schaffen, will er mehr Verantwortung übernehmen.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">Ⅲ</span>Charakterbeschreibung</h2>
+
+    <h3 style="margin-top:0">Persönlichkeit</h3>
+    <p>Goki ist laut, sprunghaft und völlig unberechenbar. Im einen Moment macht er Witze und albert herum, im nächsten ist er eiskalt und todernst. In Kämpfen lacht er oft, provoziert seine Gegner und wirkt, als hätte er Spaß daran. Viele halten ihn für verrückt, und ganz unrecht haben sie damit nicht. Wer ihn besser kennt, merkt aber schnell, dass er seine Kameraden sehr genau im Blick hat und sie um jeden Preis beschützt. Mit Regeln nimmt er es manchmal locker, mit Loyalität dagegen nie.</p>
+
+    <div class="duo" style="margin-top:22px">
+      <div>
+        <h3>Stärken</h3>
+        <ul>
+          <li>Furchtlos, auch in aussichtslosen Situationen</li>
+          <li>Unberechenbar und dadurch für Feinde schwer zu durchschauen</li>
+          <li>Schnelle Auffassungsgabe und kreative Lösungen</li>
+          <li>Hebt mit seiner Art die Moral seines Trupps</li>
+          <li>Bedingungslos loyal gegenüber seinen Kameraden</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Schwächen</h3>
+        <ul>
+          <li>Er handelt oft impulsiv und geht unnötige Risiken ein.</li>
+          <li>Er provoziert gerne, auch Vorgesetzte, und eckt dadurch an.</li>
+          <li>Wenn es um seine Schwester geht, verliert er komplett die Beherrschung.</li>
+          <li>Er lässt den Dämon in seinem Kopf manchmal zu nah an sich heran.</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3>Ängste und innere Konflikte</h3>
+    <p>Hinter dem Lachen steckt die Angst, noch einmal jemanden zu verlieren, für den er verantwortlich ist. Er kann sich nicht verzeihen, dass er Aiko damals nicht beschützen konnte. Seine verrückte Art ist auch ein Schutz, damit niemand sieht, wie sehr ihn das bis heute quält. Gleichzeitig weiß er nicht genau, wo er aufhört und wo Sōen anfängt. Manchmal fragt er sich, ob er wirklich noch er selbst ist oder ob der Dämon längst mehr Kontrolle hat, als er zugeben will.</p>
+
+    <h3>Ziele und Motivation</h3>
+    <ul>
+      <li>Seine Schwester Aiko finden, egal ob sie noch lebt oder nicht</li>
+      <li>Als Ober Verantwortung übernehmen und seine Leute sicher durch Einsätze führen</li>
+      <li>So viele Vampire wie möglich vernichten</li>
+      <li>Allen zeigen, dass auch ein „Verrückter“ ohne großen Familiennamen etwas erreichen kann</li>
+    </ul>
+
+    <h3>Moralische Grundsätze</h3>
+    <p>So verrückt Goki auch wirkt, er hat klare Grenzen. Er würde niemals einen Kameraden im Stich lassen oder als Köder opfern. Er würde keine Unschuldigen verletzen und keinen Befehl ausführen, der Zivilisten gezielt schadet. Und egal wie laut Sōen flüstert, er würde sich niemals auf die Seite der Vampire stellen.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">Ⅵ</span>Situationsfragen</h2>
+
+    <div class="case">
+      <h4>Situation 1 <span>· Befehlsverweigerung</span></h4>
+      <p>Ich bleibe ruhig, auch wenn mein Charakter gerne mal laut wird. Vor den anderen wiederhole ich den Befehl einmal klar und deutlich. Wenn die Person ihn weiter verweigert, teile ich einer anderen Person die Aufgabe zu, damit der Einsatz nicht gefährdet wird. Danach rede ich unter vier Augen mit ihr und frage nach dem Grund. Gab es einen berechtigten Einwand, nehme ich ihn ernst. War es reine Respektlosigkeit, folgen Konsequenzen nach den Regeln der Fraktion. Disziplin geht vor, auch bei einem Charakter wie Goki.</p>
+    </div>
+    <div class="case">
+      <h4>Situation 2 <span>· Loyalitätskonflikt</span></h4>
+      <p>Meine persönlichen Gefühle dürfen das Urteil nicht beeinflussen. Ich würde der Person zuhören und ihr die Chance geben, sich zu erklären, sie aber nicht vor einer fairen Untersuchung schützen. Ich gebe alle Informationen an die zuständigen Vorgesetzten weiter und halte mich aus der Entscheidung heraus, wenn ich befangen bin. Stellt sich die Schuld heraus, akzeptiere ich die Konsequenzen, auch wenn es mich schmerzt.</p>
+    </div>
+    <div class="case">
+      <h4>Situation 3 <span>· Verantwortung</span></h4>
+      <p>Ich stehe zu meinem Fehler und schiebe die Schuld nicht auf meine Leute. Ich melde das Scheitern ehrlich bei meinen Vorgesetzten und akzeptiere die Konsequenzen. Danach analysiere ich mit meinem Trupp, was schiefgelaufen ist, damit wir daraus lernen. Ein Anführer zeigt Stärke gerade dann, wenn er Verantwortung für Fehler übernimmt.</p>
+    </div>
+    <div class="case">
+      <h4>Situation 4 <span>· Machtmissbrauch</span></h4>
+      <p>Auch Vorgesetzte stehen nicht über den Regeln. Ich sammle Beweise und Zeugenaussagen und melde den Vorfall über den richtigen Dienstweg an die nächsthöhere Stelle. Ich handle nicht auf eigene Faust und stelle die Person nicht öffentlich bloß, denn das schadet der Ordnung. Wenn nötig, schütze ich die Betroffenen, bis die Sache geklärt ist.</p>
+    </div>
+    <div class="case">
+      <h4>Situation 5 <span>· IC und OOC</span></h4>
+      <p>IC und OOC trenne ich strikt. Ein IC Verstoß wird IC behandelt, egal wie gut ich mit der Person OOC befreundet bin. Ich würde sie genauso behandeln wie jeden anderen. OOC kann ich danach in Ruhe mit ihr reden und erklären, dass es nichts Persönliches ist. Ein echter Freund versteht das.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="num">Ⅶ</span>Selbsteinschätzung</h2>
+    <div class="rating">
+      <div class="row"><span class="label">RP Qualität</span><div class="bar"><i style="width:70%"></i></div><span class="val">7/10</span></div>
+      <div class="row"><span class="label">Lore Kenntnisse</span><div class="bar"><i style="width:50%"></i></div><span class="val">5/10</span></div>
+      <div class="row"><span class="label">Führungsqualitäten</span><div class="bar"><i style="width:80%"></i></div><span class="val">8/10</span></div>
+      <div class="row"><span class="label">Teamfähigkeit</span><div class="bar"><i style="width:80%"></i></div><span class="val">8/10</span></div>
+      <div class="row"><span class="label">Konfliktfähigkeit</span><div class="bar"><i style="width:70%"></i></div><span class="val">7/10</span></div>
+      <div class="row"><span class="label">Zuverlässigkeit</span><div class="bar"><i style="width:80%"></i></div><span class="val">8/10</span></div>
+      <div class="row"><span class="label">Aktivität</span><div class="bar"><i style="width:90%"></i></div><span class="val">9/10</span></div>
+    </div>
+  </section>
+
+  <section class="closing">
+    <h2><span class="num">Ⅷ</span>Schlusswort</h2>
+    <p>Vielen Dank, dass ihr euch die Zeit für meine Bewerbung nehmt. Mein Charakter ist bewusst etwas verrückter angelegt, weil ich glaube, dass so ein Typ dem RP viel Leben und spannende Momente geben kann. Trotzdem weiß ich genau, wo die Grenzen sind, und als Ober würde ich die Verantwortung für meine Leute immer ernst nehmen. Bei der Lore weiß ich, dass ich noch einiges lernen kann. Daran arbeite ich gerne. Für Rückfragen stehe ich jederzeit zur Verfügung.</p>
+    <div class="sign">Mit freundlichen Grüßen<br><b>Julian / Goki</b></div>
+  </section>
+
+</div>
+</body>
+</html>
